@@ -26,5 +26,5 @@ Bu proje, yapay zeka (LLM) ve Blokzincir teknolojilerini birleştirerek kimlik a
 
 ### 2. Projeyi Klonlayın
 ```bash
-git clone [https://github.com/kullaniciadin/phishing-guard-ai.git](https://github.com/kullaniciadin/phishing-guard-ai.git)
+git clone [https://github.com/EmreBudak09/phishing-guard-ai.git](https://github.com/EmreBudak09/phishing-guard-ai.git)
 cd phishing-guard-ai
